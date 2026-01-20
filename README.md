@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Abbas 👋
 
-<!--
-**abbas-mohsen/abbas-mohsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer with hands-on experience building real-world systems
+using Laravel, React, Flutter, and MERN.
 
-Here are some ideas to get you started:
+## 🚀 What I build
+- Booking & scheduling platforms
+- POS and management systems
+- E-commerce applications
+- Mobile apps with Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+**Frontend:** React, Flutter  
+**Backend:** Laravel, Node.js, Express  
+**Databases:** MySQL, MongoDB, SQLite  
+**Tools:** Git, REST APIs
+
+## 📌 Featured Projects
+- **SmartPOS** – Desktop POS system (C#, WPF)
+- **AllPlay / Padely** – Sports booking platform
+- **E-Commerce Platform** – Laravel API + React frontend
+- **Clinic Management System** – Laravel & MySQL
+
+👉 Check my pinned repositories below.
+
+## 📫 Contact
+- Portfolio: https://abbasmohsen.com
+- GitHub: https://github.com/abbas-mohsen
